@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 140" role="img" aria-label="Architecture: browser, Flask server, JSON data file">
-  <style>text{font:16px sans-serif;fill:#1d2733} rect{fill:#e8eef5;stroke:#1b6ca8;stroke-width:2;rx:8} .a{stroke:#1d2733;stroke-width:2;fill:none;marker-end:url(#h)}</style>
-  <defs><marker id="h" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d2733"/></marker></defs>
-  <rect x="10" y="30" width="170" height="80"/><text x="30" y="65">Browser</text><text x="30" y="90">HTML, CSS, JS</text>
-  <rect x="235" y="30" width="170" height="80"/><text x="255" y="65">Flask server</text><text x="255" y="90">Python, JSON API</text>
-  <rect x="460" y="30" width="170" height="80"/><text x="480" y="65">JSON file</text><text x="480" y="90">gradebook.json</text>
-  <path class="a" d="M180 60 L233 60"/><path class="a" d="M405 60 L458 60"/>
-  <path class="a" d="M458 85 L407 85"/><path class="a" d="M233 85 L182 85"/>
-</svg>

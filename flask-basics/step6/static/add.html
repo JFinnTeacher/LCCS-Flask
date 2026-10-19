@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Add a grade</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Add a grade</h1>
+  <nav><a href="/">Home</a> <a href="/grades">All grades</a></nav>
+  <form action="/add" method="post">
+    <label for="name">Student name</label>
+    <input id="name" name="name" type="text" required>
+    <label for="subject">Subject</label>
+    <input id="subject" name="subject" type="text" required>
+    <label for="grade">Grade (0 to 100)</label>
+    <input id="grade" name="grade" type="number" min="0" max="100" required>
+    <p><button type="submit">Save grade</button></p>
+  </form>
+</body>
+</html>
