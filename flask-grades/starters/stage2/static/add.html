@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add a grade | Student Grades</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav id="nav" aria-label="Main"></nav>
+  <main>
+    <h1>Add a grade</h1>
+    <div id="message" role="status"></div>
+
+    <!-- TODO 4: build the form.
+         - <form class="card" method="post" action="/add">
+         - three labelled inputs. Their name attributes must be exactly: name, subject, grade
+           (Flask reads request.form["name"] and so on, so the name attribute is the link).
+           Give each one an id as well, and point its <label for="..."> at that id.
+         - grade should be type="number" with min="0" and max="100"
+         - add the required attribute to all three
+         - a submit button
+         Open the browser tools and change an input's name attribute. Submit and watch what Flask receives. -->
+  </main>
+  <script src="/nav.js"></script>
+  <script src="/add.js"></script>
+</body>
+</html>

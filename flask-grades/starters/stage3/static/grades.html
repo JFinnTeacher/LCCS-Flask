@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All grades | Student Grades</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav id="nav" aria-label="Main"></nav>
+  <main>
+    <h1>All grades</h1>
+    <!-- A GET form: the browser puts the choices in the address (grades.html?subject=Maths&sort=grade) -->
+    <!-- TODO 4: build a GET form: <form class="card row" method="get" action="/grades.html">
+         - a <select id="subject" name="subject"> (grades.js fills in the options for you)
+         - a <select id="sort" name="sort"> with two options: value="name" (Name) and value="grade" (Grade, highest first)
+         - a submit button
+         A GET form puts its fields in the address: grades.html?subject=Maths&sort=grade
+         That means you can bookmark and share the result. Submit it and look at the address bar. -->
+
+    <table>
+      <thead><tr><th>Name</th><th>Subject</th><th>Grade</th></tr></thead>
+      <tbody id="table-body"></tbody>
+    </table>
+  </main>
+  <script src="/nav.js"></script>
+  <script src="/grades.js"></script>
+</body>
+</html>

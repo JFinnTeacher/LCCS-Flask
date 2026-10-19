@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Computer Science Coursework Report</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Computer Science Coursework Report</h1>
+    <p>Project title: Grade Book (worked example)</p>
+  </header>
+  <nav aria-label="Report sections">
+    <ul>
+      <li><a href="#meeting-the-brief">1. Meeting the brief</a></li>
+      <li><a href="#investigation">2. Investigation</a></li>
+      <li><a href="#plan-and-design">3. Plan and design</a></li>
+      <li><a href="#create">4. Create</a></li>
+      <li><a href="#evaluation">5. Evaluation</a></li>
+      <li><a href="#references">6. References</a></li>
+      <li><a href="#word-count">7. Word count</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section id="meeting-the-brief" data-limit="400" data-strict>
+      <h2>1. Meeting the brief</h2>
+      <p class="prompt">Embed your video (5 minutes maximum, 1 GB maximum, no identifiable people, voiceover allowed). In it, deal with EACH requirement you attempted and show how you achieved it. Add a short written description with images if you wish. Delete these prompts as you write.</p>
+      <video controls width="720" src="media/demo.webm">Your browser cannot play this video.</video>
+      <p>The Grade Book lets a teacher record, correct and analyse student results. The video shows each requirement being met in turn.</p><ul><li><strong>R2 and R3 (store and validate data):</strong> the form rejects a grade of 101 and saves 100, then the row appears in the table.</li><li><strong>R6 (analysis):</strong> the Analytics page shows the mean, median and mode, and a chart of grade bands.</li></ul>
+    </section>
+    <section id="investigation" data-limit="400">
+      <h2>2. Investigation</h2>
+      <p class="prompt">Show evidence of YOUR OWN research on the theme and on existing solutions or systems. Research with potential end users (an interview, survey or questionnaire) so you understand their needs. Put every source in the References section.</p>
+      <p>I interviewed two teachers. Both said typing grades into a spreadsheet caused mistakes, and that they mostly wanted to see failing results quickly. I compared the school's management system with a shared spreadsheet and listed what each did well and badly.</p>
+    </section>
+    <section id="plan-and-design" data-limit="400">
+      <h2>3. Plan and design</h2>
+      <p class="prompt">Describe your design and how it meets the brief AND your end user's needs. Include a DETAILED flowchart or architecture diagram. Explain each technology you plan to use (hardware and software) and how it is used.</p>
+      <p>The browser talks to a Flask server, which reads and writes a JSON data file. The architecture diagram below shows each part. Flask was chosen because it is Python, which I already know.</p><figure><img src="media/architecture.svg" alt="Architecture diagram: browser, Flask server, JSON data file"><figcaption>Figure 1: architecture of the Grade Book</figcaption></figure>
+    </section>
+    <section id="create" data-limit="850">
+      <h2>4. Create</h2>
+      <p class="prompt">Include a progress log (weekly or fortnightly) of key milestones. Explain some UNIT TESTING you did. Explain ONE problem you met and how you overcame it. Choose ONE important piece of code you designed and wrote, show a screenshot, and explain it.</p>
+      <h3>Progress log</h3><p><strong>Week 5:</strong> wrote the code that loads and saves the JSON file, converted the old CSV, and fixed a bug where two quick saves overwrote each other.</p><h3>Unit testing</h3><p>I wrote pytest tests for mean, median and mode and compared them against Python's statistics module on 200 random lists.</p>
+    </section>
+    <section id="evaluation" data-limit="450">
+      <h2>5. Evaluation</h2>
+      <p class="prompt">Evaluate the final artefact against the requirements in the brief. Say how well it met your end users' needs (refer back to section 2). Suggest, with a reason, how it could be improved in future.</p>
+      <p>Every Must requirement was met. The teacher I tested with completed all three tasks, but hesitated over the Edit button, so I would add a clearer label next. With more time I would add logins.</p>
+    </section>
+    <section id="references" data-nocount>
+      <h2>6. References</h2>
+      <p class="prompt">List every source: books, websites, reports, source code, and ANY material generated with AI software. Leaving a source out can count as plagiarism.</p>
+      <ul><li>Jigsaw, "Mental health apps". Example reference only.</li></ul>
+    </section>
+    <section id="word-count" data-nocount>
+      <h2>7. Summary word count</h2>
+      <p>Fill this in automatically with: <code>python word_count.py Report/index.html --update</code></p>
+      <table>
+        <thead><tr><th scope="col">Section</th><th scope="col">Word count</th></tr></thead>
+        <tbody>
+          <tr><td>1. Meeting the brief</td><td data-count="meeting-the-brief">0</td></tr>
+          <tr><td>2. Investigation</td><td data-count="investigation">0</td></tr>
+          <tr><td>3. Plan and design</td><td data-count="plan-and-design">0</td></tr>
+          <tr><td>4. Create</td><td data-count="create">0</td></tr>
+          <tr><td>5. Evaluation</td><td data-count="evaluation">0</td></tr>
+          <tr><th scope="row">Total</th><td data-count="total">0</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

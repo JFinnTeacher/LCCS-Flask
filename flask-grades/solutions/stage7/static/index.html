@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grade Book</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav id="nav" aria-label="Main"></nav>
+  <main>
+    <h1>Grade Book</h1>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <form id="grade-form" class="card">
+      <h2>Add a grade</h2>
+      <p class="hint">Type a new name, or pick an existing one from the suggestions.</p>
+      <div class="row">
+        <div>
+          <label for="student">Student</label>
+          <input type="text" id="student" list="student-list" required autocomplete="off">
+          <datalist id="student-list"></datalist>
+        </div>
+        <div>
+          <label for="class-group">Class group</label>
+          <input type="text" id="class-group" list="class-list" value="5A" required autocomplete="off">
+          <datalist id="class-list"></datalist>
+        </div>
+        <div>
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" list="subject-list" required autocomplete="off">
+          <datalist id="subject-list"></datalist>
+        </div>
+        <div>
+          <label for="grade">Grade (0 to 100)</label>
+          <input type="number" id="grade" min="0" max="100" required>
+        </div>
+        <div><button type="submit">Save grade</button></div>
+      </div>
+    </form>
+
+    <div class="card row">
+      <div>
+        <label for="filter-student">Show student</label>
+        <select id="filter-student"></select>
+      </div>
+      <div>
+        <label for="filter-subject">Show subject</label>
+        <select id="filter-subject"></select>
+      </div>
+    </div>
+
+    <table>
+      <caption class="sr-only">Grades</caption>
+      <thead><tr><th>Student</th><th>Class</th><th>Subject</th><th>Grade</th><th>Actions</th></tr></thead>
+      <tbody id="table-body"></tbody>
+    </table>
+  </main>
+  <script src="nav.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

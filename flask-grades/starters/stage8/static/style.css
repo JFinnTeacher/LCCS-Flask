@@ -1,0 +1,38 @@
+:root { --accent: #1b6ca8; --bg: #f5f7fa; --ink: #1d2733; --good: #2e8b57; --bad: #c0392b; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+nav { background: var(--accent); padding: .75rem 1rem; display: flex; gap: 1.25rem; flex-wrap: wrap; }
+nav a { color: #fff; text-decoration: none; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 900px; margin: 1.5rem auto; padding: 0 1rem; }
+h1 { margin-top: 0; }
+form.card, .card { background: #fff; border: 1px solid #d5dbe3; border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 1.25rem; }
+label { display: block; font-weight: 600; margin-top: .75rem; }
+input, select, button { font: inherit; padding: .45rem .6rem; margin-top: .25rem; }
+input[type=text], input[type=number], select { width: 100%; max-width: 22rem; }
+button { background: var(--accent); color: #fff; border: 0; border-radius: 6px; cursor: pointer; margin-top: 1rem; }
+button:hover { filter: brightness(1.1); }
+table { border-collapse: collapse; width: 100%; background: #fff; }
+th, td { border: 1px solid #d5dbe3; padding: .4rem .7rem; text-align: left; }
+th { background: #e8eef5; }
+td.fail { color: var(--bad); font-weight: 600; }
+.flash { padding: .6rem 1rem; border-radius: 6px; margin-bottom: .75rem; }
+.flash.success { background: #e3f4ea; border: 1px solid var(--good); }
+.flash.error { background: #fbe9e7; border: 1px solid var(--bad); }
+.stats { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.stat { flex: 1 1 8rem; background: #fff; border: 1px solid #d5dbe3; border-radius: 8px; padding: .75rem 1rem; }
+.stat strong { display: block; font-size: 1.6rem; }
+.chart { width: 100%; min-height: 320px; }
+button.secondary { background: #5b6b7c; }
+button.danger { background: var(--bad); }
+button.small { margin-top: 0; padding: .25rem .6rem; }
+.row { display: flex; gap: 1rem; flex-wrap: wrap; align-items: flex-end; }
+.row > div { flex: 1 1 10rem; }
+.row input, .row select { max-width: none; width: 100%; }
+.status { min-height: 1.5rem; font-weight: 600; }
+.status.error { color: var(--bad); }
+.status.ok { color: var(--good); }
+:focus-visible { outline: 3px solid #f5a623; outline-offset: 2px; }
+.sr-only { position: absolute; left: -9999px; }
+
+.hint { color: #555; font-size: 0.9rem; margin: 0 0 0.75rem; }

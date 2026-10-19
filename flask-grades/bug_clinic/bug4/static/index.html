@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Students</title></head>
+<body>
+  <h1>Students</h1>
+  <form method="post" action="/add">
+    <input type="text" name="name" required>
+    <button type="submit">Add</button>
+  </form>
+  <ul id="list"></ul>
+  <script>
+    fetch("/api/students")
+      .then(response => response.json())
+      .then(names => {
+        const list = document.getElementById("list");
+        if (names.length === 0) list.appendChild(document.createElement("li")).textContent = "No students yet";
+        for (const name of names) list.appendChild(document.createElement("li")).textContent = name;
+      });
+  </script>
+</body>
+</html>

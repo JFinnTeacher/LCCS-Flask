@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search | Student Grades</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav id="nav" aria-label="Main"></nav>
+  <main>
+    <h1>Student search</h1>
+    <form id="search-form" class="card">
+      <label for="searchname">Student name</label>
+      <input type="text" id="searchname" name="searchname" list="student-names" autocomplete="off" required>
+      <datalist id="student-names"></datalist>
+      <button type="submit">Search</button>
+    </form>
+
+    <div id="response"></div>
+    <div id="graph" class="chart"></div>
+  </main>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="/nav.js"></script>
+  <script src="/search.js"></script>
+</body>
+</html>

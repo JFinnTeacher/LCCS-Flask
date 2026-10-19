@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search | Student Grades</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav id="nav" aria-label="Main"></nav>
+  <main>
+    <h1>Student search</h1>
+
+    <!-- TODO 3: build the search form (give it id="search-form" and class="card"):
+         - a <label for="searchname"> and a text input with id="searchname", name="searchname",
+           list="student-names", autocomplete="off" and required
+         - <datalist id="student-names"></datalist>  (search.js fills it with names, the browser shows them as suggestions)
+         - a submit button -->
+
+    <div id="response"></div>
+    <div id="graph" class="chart"></div>
+  </main>
+  <!-- Plotly draws the chart. The version number is pinned. "plotly-latest" stopped updating years ago. -->
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="/nav.js"></script>
+  <script src="/search.js"></script>
+</body>
+</html>
