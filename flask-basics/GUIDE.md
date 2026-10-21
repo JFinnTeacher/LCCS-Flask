@@ -26,7 +26,19 @@ A route is just a link between an address and a function. If you can say which f
 2. In Thonny, install Flask once: Tools, Manage packages, search `flask`, Install.
 3. In Thonny, create `app.py` and save it in `class-grades`. Open the same folder in VS Code for the HTML and CSS files.
 
-Thonny's Stop button then Run restarts the server. Do that after every change to `app.py`. HTML files only need a browser refresh.
+> **Remember: restart the server after every change to `app.py`.**
+>
+> Flask does not see changes to `app.py` while it is running. If you add a route and keep the old server going, the new address gives **404 Not Found** even though your code is correct.
+>
+> - **Thonny:** press Stop, then Run.
+> - **VS Code terminal:** close the terminal (or press Ctrl+C), open a new one, then start the server again:
+>
+>   ```
+>   cd class-grades
+>   python app.py
+>   ```
+>
+> HTML and CSS files only need a browser refresh.
 
 ---
 
