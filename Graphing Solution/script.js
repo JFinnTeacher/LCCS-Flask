@@ -23,15 +23,33 @@ document.getElementById("dataForm").addEventListener("submit", function (event) 
 
 function drawGraph() {
     // Choose a colour for each bar using a loop and a condition
+    let target = Number(document.getElementById("targetInput").value);
     let colours = [];
+    let dayTypes = [];
     for (let i = 0; i < schoolDays.length; i++) {
-        if (schoolDays[i] === true) {
+        if (hours[i] > target) {
+            colours.push("crimson");
+        } else if (schoolDays[i] === true) {
             colours.push("royalblue");
             dayTypes.push("School Day");
         } else {
             colours.push("orange");
             dayTypes.push("Not a School Day");
         }
+    }
+
+    function showStats() {
+        let total = 0;
+        let maxIndex = 0;
+
+        for (let i = 0; i < hours.length; i++) {
+            total = total + hours[i];
+            if (hours[i] > hours[maxIndex]) {
+                maxIndex = i;
+            }
+        }
+
+        document.getElementById("stats").innerText = `Total: ${total} hours over ${days.length} days. Highest: ${days[maxIndex]}(${hours[maxIndex]} hours). `;
     }
 
     // The data: one trace
@@ -47,10 +65,22 @@ function drawGraph() {
     // The layout: title and axis labels
     let layout = {
         title: "Daily Screen Time (blue = school day, orange = not)",
-        xaxis: { title: "Day", categoryorder: "total descending" },
-        yaxis: { title: "Hours" }
+        xaxis: { title: "Day" },
+        yaxis: { title: "Hours" },
+        shapes: [{
+            type: "line",
+            xref: "paper",
+            x0: 0,
+            x1: 1,
+            y0: target,
+            y1: target,
+            line: { color: "red", dash: "dash" }
+        }]
+
     };
 
     // Draw it in the div with id="graph"
     Plotly.newPlot("graph", [trace], layout);
+    document.getElementById("targetInput").addEventListener("input", drawGraph);
+    document.getElementById("targetInput").addEventListener("input", showStats);
 }
