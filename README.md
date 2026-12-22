@@ -16,6 +16,7 @@ The repo contains **sample code and example sites** you can open, run and adapt 
 | [`Assets/Spurs Info System`](Assets/Spurs%20Info%20System) | A full Flask example site that reads football data from a CSV file, takes a survey through a web form and draws a graph with matplotlib |
 | [`BasicFlaskExample`](BasicFlaskExample) | A minimal Flask app that reads from and writes to a CSV file from a web page, with step-by-step notes |
 | [`Flask Sample`](Flask%20Sample) | A starter Flask project to build on |
+| [`Flask Guide`](Flask%20Guide) | *Flask From the Ground Up*: a step-by-step guide to building a class grades site (Markdown and PDF), plus an older read-and-write CSV example in `Old Files` |
 | [`Assets/November26CPL`](Assets/November26CPL) | Workshop materials, sample data and the running order from the November 2026 CPL session |
 
 ## Running a Flask example
